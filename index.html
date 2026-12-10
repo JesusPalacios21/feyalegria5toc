@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>BLESSED 2026 · Invitación</title>
+    <meta name="theme-color" content="#430610" />
+    <meta property="og:title" content="BLESSED 2026 · Invitación" />
+    <meta
+      property="og:description"
+      content="I.E. Fe y Alegría N.º 30 · 16 de diciembre"
+    />
+    <meta
+      property="og:image"
+      content="https://TU-DOMINIO.vercel.app/img/head.jpg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;0,700;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&family=Cinzel:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <canvas id="fx"></canvas>
+    <div id="gate">
+      <div class="logo">
+        <img
+          src="img/insignia.png"
+          alt="Insignia del colegio"
+          onerror="this.remove()"
+        />
+      </div>
+      <p class="cap">Estás invitado</p>
+      <p class="tw" id="tw" aria-label="BLESSED 2026"></p>
+      <p class="cap sub">Fe y Alegría N.º 30 · 5.º “C”</p>
+      <button class="btn" id="open">Abrir invitación</button>
+    </div>
+    <button id="mus" aria-label="Activar o silenciar música">🔊</button>
+
+    <header id="hero">
+      <div class="ph">
+        <div
+          class="bg"
+          style="
+            background-image:
+              url(&quot;img/head.jpg&quot;),
+              linear-gradient(170deg, #c8202f, #7a0c19 55%, #430610);
+          "
+        ></div>
+        <div class="hc">
+          <p class="cap" style="--i: 0">Nos graduamos</p>
+          <h1 class="scr" style="--i: 1">Blessed</h1>
+          <p class="cap d" style="--i: 2">16 · Diciembre · 2026</p>
+          <p class="cap d" style="--i: 3; margin-top: 8px; opacity: 0.85">
+            I.E. Fe y Alegría N.º 30 · 5.º “C”
+          </p>
+        </div>
+      </div>
+      <div class="pn">
+        <p>Promoción BLESSED 2026</p>
+        <span class="hrt">♥</span>
+      </div>
+    </header>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">Nos complace invitarte</h2>
+        <div class="ln rv"></div>
+        <p class="txt rv">
+          Con inmensa alegría culminamos nuestra etapa escolar.
+        </p>
+        <p class="txt rv">
+          Nos honra invitarte a compartir con nosotros la ceremonia y la fiesta
+          de nuestra promoción.
+        </p>
+        <p class="txt rv" style="color: var(--blue)">
+          Tu presencia hará este recuerdo aún más especial.
+        </p>
+      </div>
+    </section>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Falta muy poco</h2>
+        <div class="ln rv"></div>
+        <div class="cd rv">
+          <div><b id="d">0</b><span>Días</span></div>
+          <div><b id="h">0</b><span>Horas</span></div>
+          <div><b id="m">0</b><span>Min</span></div>
+          <div><b id="s">0</b><span>Seg</span></div>
+        </div>
+        <div class="row rv" style="margin-top: 34px">
+          <a
+            class="btn"
+            target="_blank"
+            rel="noopener"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Promoci%C3%B3n+BLESSED+-+I.E.+Fe+y+Alegr%C3%ADa+N%C2%BA+30&dates=20261217T000000Z/20261217T050000Z&location=Villa+Real+Luxury,+C.+Gonzales+363,+Chincha"
+            >Guardar en calendario</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">Lo que significa BLESSED</h2>
+        <div class="ln rv"></div>
+        <ul class="bl">
+          <li class="rv"><b>B</b><span>Brillamos con luz propia</span></li>
+          <li class="rv">
+            <b>L</b><span>Logramos cada meta que nos proponemos</span>
+          </li>
+          <li class="rv"><b>E</b><span>Egresamos con orgullo</span></li>
+          <li class="rv">
+            <b>S</b><span>Siempre mantendremos la promesa</span>
+          </li>
+          <li class="rv"><b>S</b><span>Somos unidos</span></li>
+          <li class="rv"><b>E</b><span>Excelentes</span></li>
+          <li class="rv">
+            <b>D</b><span>Destacados en todo lo que viene</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Nuestra promoción</h2>
+        <div class="ln rv"></div>
+        <p class="hint rv">Toca la foto para verla en grande</p>
+        <div class="gal rv">
+          <div
+            class="gstage"
+            id="gstage"
+            tabindex="0"
+            aria-label="Fotos de la promoción"
+          ></div>
+          <button class="gb gp" id="pv" aria-label="Foto anterior">‹</button>
+          <button class="gb gn" id="nx" aria-label="Foto siguiente">›</button>
+        </div>
+        <div class="thumbs rv" id="thumbs"></div>
+        <div class="pb"><i id="pbi"></i></div>
+        <p class="cnt" id="cnt"></p>
+      </div>
+    </section>
+    <div id="lb" role="dialog" aria-label="Foto ampliada">
+      <img id="lbi" alt="" /><button aria-label="Cerrar">×</button>
+    </div>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Programa</h2>
+        <div class="ln rv"></div>
+        <div class="tl">
+          <div class="rv">
+            <b>7:00 pm</b>
+            <article>
+              <h3>Recepción</h3>
+              <span>Bienvenida y acomodo de familias e invitados</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:00 pm</b>
+            <article>
+              <h3>Ingreso triunfal</h3>
+              <span>Nuestros promocionados entran con música y alegría</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:30 pm</b>
+            <article>
+              <h3>Palabras para los promocionados</h3>
+              <span>Un momento de gratitud y despedida</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>9:00 pm</b>
+            <article>
+              <h3>Entrega de diplomas</h3>
+              <span>El reconocimiento a su esfuerzo</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>9:30 pm</b>
+            <article>
+              <h3>Baile con sus padres</h3>
+              <span>Un baile y un abrazo muy especial</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>10:15 pm</b>
+            <article>
+              <h3>Brindis y compartir</h3>
+              <span>Celebramos juntos esta etapa</span>
+            </article>
+          </div>
+        </div>
+        <p
+          class="rv"
+          style="opacity: 0.75; margin-top: 14px; font-size: 0.9rem"
+        >
+          Horarios referenciales
+        </p>
+      </div>
+    </section>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">¿Dónde será?</h2>
+        <div class="ln rv"></div>
+        <div class="card rv">
+          <p class="scr">Villa Real Luxury</p>
+          <p class="cap" style="margin: 8px 0">C. Gonzales N.º 363 · Chincha</p>
+          <p style="margin-bottom: 18px">
+            Miércoles 16 de diciembre · 7:00 p. m.
+          </p>
+          <a
+            class="btn rb"
+            target="_blank"
+            rel="noopener"
+            href="https://maps.app.goo.gl/t3NpFpGJLDT4HYWaA?g_st=iw"
+            >Cómo llegar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Detalles</h2>
+        <div class="ln rv"></div>
+        <div class="g3">
+          <div class="rv">
+            <i aria-hidden="true">👔</i>
+            <h3>Vestimenta</h3>
+            <p>Elegante para todos los invitados.</p>
+          </div>
+          <div class="rv">
+            <i class="sw" aria-hidden="true"></i>
+            <h3>Rojo vino</h3>
+            <p>
+              Este color es solo para los promocionados. ¡Por favor, no lo uses!
+            </p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">⏰</i>
+            <h3>Puntualidad</h3>
+            <p>La recepción empieza a las 7:00 p. m.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">📸</i>
+            <h3>Fotos</h3>
+            <p>Habrá un espacio para el recuerdo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue" id="rsvp">
+      <div class="in">
+        <h2 class="scr rv">Confirma tu asistencia</h2>
+        <div class="ln rv"></div>
+        <form class="rv" onsubmit="return false;">
+          <label
+            >Tu nombre<input
+              id="nm"
+              placeholder="Nombre y apellido"
+              autocomplete="name"
+          /></label>
+          <label
+            >Personas que asistirán<select id="ng">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select></label
+          >
+          <div class="row">
+            <button class="btn" id="yes" type="button">Sí, asistiré</button>
+            <button class="btn ol" id="no" type="button">No podré ir</button>
+          </div>
+          <div class="row" style="margin-top: 0">
+            <button class="btn ol" id="sh" type="button">
+              Compartir invitación
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer
+      class="band blue"
+      style="padding-bottom: 100px; background: #430610"
+    >
+      <div class="in rv">
+        <p class="scr">Gracias por ser parte de nuestra historia</p>
+        <p class="cap" style="margin-top: 14px">BLESSED 2026</p>
+        <p style="opacity: 0.7">I.E. Fe y Alegría N.º 30 · 5.º “C”</p>
+      </div>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>
